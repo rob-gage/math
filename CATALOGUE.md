@@ -1,3 +1,3 @@
-# Math Projects
+# Math projects
 
-- `oeis-a067922`: Proof of Franklin Adams-Watters' conjecture on OEIS A067992
+- [OEIS A067992](oeis-a067992/) · Every pair of consecutive terms is coprime, proving Franklin T. Adams-Watters’ conjecture.

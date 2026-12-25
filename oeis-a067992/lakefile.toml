@@ -1,0 +1,11 @@
+name = "a067992"
+defaultTargets = ["A067992"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "A067992"
+moreLeanArgs = ["-j2"]
